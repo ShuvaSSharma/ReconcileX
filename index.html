@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ReconcileX accounts receivable workspace">
+  <title>ReconcileX | Accounts Receivable</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true">↗</span> Reconcile<span>X</span></div>
+    <div class="side-caption">FINANCE WORKSPACE</div>
+    <nav aria-label="Workspace">
+      <button data-view="overview"><span aria-hidden="true">◫</span> Overview</button>
+      <button data-view="invoices"><span aria-hidden="true">▤</span> Invoices</button>
+      <button data-view="payments"><span aria-hidden="true">⇄</span> Payment matching</button>
+      <button data-view="exceptions"><span aria-hidden="true">◇</span> Exception queue</button>
+    </nav>
+    <div class="side-footer"><i></i> Demo workspace</div>
+  </aside>
+  <main>
+    <header class="topbar"><span>Finance <b>/</b> Accounts receivable</span><span id="snapshot"></span></header>
+    <div class="workspace" id="workspace"></div>
+  </main>
+  <dialog id="detail"><div id="detail-content"></div><form method="dialog"><button class="secondary">Close</button></form></dialog>
+</body>
+</html>

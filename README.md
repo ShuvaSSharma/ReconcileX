@@ -1,6 +1,6 @@
 # ReconcileX
 
-**The customer paid. Which invoices did they mean?**
+**Businesses make their payments but which invoices did they mean?**
 
 ReconcileX is a browser-based accounts receivable demo for B2B finance teams. It connects the big picture, like overdue balances and customer concentration, to the daily work of figuring out where a payment belongs and why an invoice is still open.
 
